@@ -38,12 +38,12 @@ Self-hosted apps that run on your own machine, so the code never leaves it.
 
 ## Browser games
 
-Before Verge I made two browser games with Three.js and no asset files: every model, sound and song is generated in code.
+I also build two browser games with Three.js and no asset files: every model and sound is generated in code. Both have online co-op and a self-updating Windows app.
 
 | Game | Engineering highlights | Play |
 | --- | --- | --- |
-| [Power Trip](https://github.com/czinabu/power-trip) | Modular source that builds to one HTML file, online co-op over WebRTC with a TURN relay on a Vercel function, motion-capture animation, and a Windows app (Electron) that updates itself from nightly GitHub Actions releases | [Play](https://power-trip.vercel.app) |
-| [Neon Trench](https://github.com/czinabu/neon-trench) | 6DOF flight combat with a 22-operation campaign and procedural trenches, plus a Windows desktop build | [Play](https://neon-trench.vercel.app/) |
+| [Power Trip](https://github.com/czinabu/power-trip) | Third-person action with three heroes, each with a 13-chapter campaign, plus raids, duels and a shared fourth act. Online co-op for up to four over WebRTC (PeerJS) with Cloudflare TURN relays, a Vite build that inlines everything into one HTML file, motion-capture animation, and an Electron Windows app that updates itself from GitHub Actions releases, with Playwright smoke tests | [Play](https://power-trip.vercel.app) |
+| [Neon Trench](https://github.com/czinabu/neon-trench) | 6DOF flight combat with a 22-operation campaign, a walkable carrier hub and fleet battles you command from the bridge. Online co-op for up to four pilots with a TURN relay on a Vercel function, mouse, gamepad and touch controls, no build step, and a Windows app that updates itself from GitHub Actions releases | [Play](https://neon-trench.vercel.app/) |
 
 ## Tech
 
