@@ -4,6 +4,8 @@ I build AI-powered web apps and games, mostly with JavaScript/TypeScript, Claude
 
 🌐 [calebzinabu.vercel.app](https://calebzinabu.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/calebzinabu/) · 📫 czinabu@gmail.com · Wichita, KS · Open to freelance work
 
+📚 Currently studying for **AWS Certified Cloud Practitioner**, then **AWS Solutions Architect – Associate**.
+
 ---
 
 ## 🎮 Now building: [Verge](https://github.com/czinabu/verge)
@@ -28,8 +30,17 @@ Outreach assistant for sales reps. It drafts LinkedIn, email and phone openers, 
 - **Quality:** API and prompt tests plus typechecking in GitHub Actions on every PR
 
 ### [Rolevisor](https://github.com/czinabu/rolevisor) · [Live](https://rolevisor.vercel.app)
-Rewrites a resume for a specific job posting. It shows a match score, which skills you have and which are missing, and a list of what changed.
+Tailors a resume to a job posting and writes the cover letter. It scores keywords before and after like an applicant tracking system, shows which skills you have and which are missing, and lists what changed.
+- **Job search:** live openings from Greenhouse, Lever and Ashby job boards plus remote job feeds, filtered by your titles and location, sent to the tailor in one click
+- **Works without a model:** the keyword score, formatting and bullet checks, resume templates and application log are free
 - **Stack:** Next.js, TypeScript, Claude API, Ollama / LM Studio
+
+### D.E.N.N.I.S. · *source private for now*
+A local-first personal AI assistant for Windows. It runs on local models, sizes itself to the PC's GPU and memory, benchmarks each installed model and routes every ask to the one that does it best, and steps aside when a game starts.
+- **Memory:** a second brain of linked notes plus long-term semantic memory
+- **Voice:** on-device speech-to-text, a wake word and spoken replies, with no GPU memory used
+- **Reach:** a phone companion over Tailscale, and cloud models (Claude, Gemini, OpenAI, Grok) only with approval and a hard budget
+- **Stack:** Python, FastAPI, React, TypeScript, Tauri, LM Studio / llama.cpp / Ollama
 
 ### Local AI dev tools
 Self-hosted apps that run on your own machine, so the code never leaves it.
@@ -38,16 +49,16 @@ Self-hosted apps that run on your own machine, so the code never leaves it.
 
 ## Browser games
 
-I also build two browser games with Three.js and no asset files: every model and sound is generated in code. Both have online co-op and a self-updating Windows app.
+I also build two browser games with Three.js. Both have online co-op for up to four and a Windows app.
 
 | Game | Engineering highlights | Play |
 | --- | --- | --- |
-| [Power Trip](https://github.com/czinabu/power-trip) | Third-person action with three heroes, each with a 13-chapter campaign, plus raids, duels and a shared fourth act. Online co-op for up to four over WebRTC (PeerJS) with Cloudflare TURN relays, a Vite build that inlines everything into one HTML file, motion-capture animation, and an Electron Windows app that updates itself from GitHub Actions releases, with Playwright smoke tests | [Play](https://power-trip.vercel.app) |
-| [Neon Trench](https://github.com/czinabu/neon-trench) | 6DOF flight combat with a 22-operation campaign, a walkable carrier hub and fleet battles you command from the bridge. Online co-op for up to four pilots with a TURN relay on a Vercel function, mouse, gamepad and touch controls, no build step, and a Windows app that updates itself from GitHub Actions releases | [Play](https://neon-trench.vercel.app/) |
+| [Power Trip](https://github.com/czinabu/power-trip) (free fan project) | Third-person action with three heroes, each with a 13-chapter campaign, plus raids, duels and a shared fourth act. Online co-op for up to four over WebRTC (PeerJS) with Cloudflare TURN relays, a Vite build that inlines everything into one HTML file, motion-capture animation, and an Electron Windows app that updates itself from GitHub Actions releases, with Playwright smoke tests | [Play](https://power-trip.vercel.app) |
+| Neon Trench ($5 on [itch.io](https://dololegacy.itch.io/neon-trench)) | 6DOF flight combat with a 22-operation campaign, a walkable carrier hub and fleet battles you command from the bridge. Ships, the carrier and the trench are modelled in Blender and packed into the game. Online co-op for up to four pilots with a TURN relay on a Vercel function, mouse, gamepad and touch controls, no build step, and one codebase that serves a free web demo and the full Windows game | [Free demo](https://neon-trench.vercel.app/) · [Buy](https://dololegacy.itch.io/neon-trench) |
 
 ## Tech
 
 **Languages:** JavaScript · TypeScript · Python · GDScript · C++ · HTML/CSS
-**Frameworks:** Node.js · Next.js · FastAPI · Godot 4 · Three.js · Electron
+**Frameworks:** Node.js · Next.js · React · FastAPI · Tauri · Godot 4 · Three.js · Electron · Blender
 **AI:** Claude API · Claude Code · Ollama · LM Studio · Qwen · Gemma
-**Infra:** Vercel · GitHub Actions · Docker · Linux · Tailscale
+**Infra:** Vercel · GitHub Actions · Docker · Linux · Tailscale · AWS (studying)
